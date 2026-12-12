@@ -2,8 +2,8 @@
 
 [Kembali ke daftar bidang](../README.md)
 
-| No  | Materi                | Catatan | Latihan | Nilai Catatan | Nilai Latihan | Hasil |
-| --- | --------------------- | ------- | ------- | ------------- | ------------- | ----- |
+| No  | Materi                 | Catatan | Latihan | Nilai Catatan | Nilai Latihan | Hasil  |
+| --- | ---------------------- | ------- | ------- | ------------- | ------------- | ------ |
 | 01  | Javascript Fundamental | -       | -       | 0             | 0             | Kosong |
 
 ## Rincian Penilaian
